@@ -23,3 +23,6 @@ npm run dev
 - Front-end only, no backend/API.
 - Data is mocked locally based on the assignment brief.
 - Focus was placed on clean UI, responsive layout, and component structure.
+
+## Live Demo
+- Production URL: https://safe-with-carmen-dashboard.vercel.app
