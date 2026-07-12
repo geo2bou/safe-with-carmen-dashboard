@@ -1,0 +1,31 @@
+export const robot = {
+  model: 'Unitree Go2',
+  battery: 76,
+  mode: 'patrol',
+  tempC: 34,
+  gas: 'normal',
+  signal: 'stable',
+  uptime: '04h 18m',
+  lastSync: '09:44',
+  coverage: 82,
+  speed: '1.4 m/s',
+  activeZone: 'Zone A',
+  detections: [
+    { id: 'DT-1', type: 'No helmet detected', zone: 'Zone A', time: '09:41', severity: 'high' },
+    { id: 'DT-2', type: 'Obstacle on patrol path', zone: 'Zone C', time: '09:43', severity: 'medium' },
+    { id: 'DT-3', type: 'Restricted area movement', zone: 'Zone B', time: '09:44', severity: 'critical' },
+  ],
+  patrolZones: [
+    { zone: 'Zone A', completion: 92, status: 'active' },
+    { zone: 'Zone B', completion: 74, status: 'warning' },
+    { zone: 'Zone C', completion: 61, status: 'delayed' },
+    { zone: 'Zone D', completion: 88, status: 'clear' },
+  ],
+  timeline: [
+    { time: '09:20', event: 'Patrol started', status: 'info' },
+    { time: '09:28', event: 'Entered Zone A', status: 'info' },
+    { time: '09:41', event: 'No helmet detected', status: 'high' },
+    { time: '09:43', event: 'Obstacle avoided', status: 'medium' },
+    { time: '09:44', event: 'Restricted movement detected', status: 'critical' },
+  ],
+};
